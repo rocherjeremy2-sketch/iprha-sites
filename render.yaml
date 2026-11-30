@@ -1,0 +1,23 @@
+# Les trois sites de l'IPRHA sur Render (sites statiques). Le build décompresse sites.zip.
+services:
+  - type: web
+    name: ankylo-games
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./ankylo-games
+    domains:
+      - ankylo-games.iprha.fr
+  - type: web
+    name: boutique-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./boutique
+    domains:
+      - boutique.iprha.fr
+  - type: web
+    name: registres-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./registres
+    domains:
+      - registres.iprha.fr
