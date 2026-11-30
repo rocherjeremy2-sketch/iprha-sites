@@ -21,3 +21,31 @@ services:
     staticPublishPath: ./registres
     domains:
       - registres.iprha.fr
+  - type: web
+    name: ankylo-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./ankylo
+    domains:
+      - ankylo.iprha.fr
+  - type: web
+    name: citadelle-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./citadelle
+    domains:
+      - citadelle.iprha.fr
+  - type: web
+    name: agents-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./agents
+    domains:
+      - agents.iprha.fr
+  - type: web
+    name: reception-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./reception
+    domains:
+      - reception.iprha.fr
