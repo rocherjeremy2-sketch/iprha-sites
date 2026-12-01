@@ -49,3 +49,10 @@ services:
     staticPublishPath: ./reception
     domains:
       - reception.iprha.fr
+  - type: web
+    name: sites-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./sites
+    domains:
+      - sites.iprha.fr
