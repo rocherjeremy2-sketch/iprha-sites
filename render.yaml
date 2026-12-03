@@ -56,20 +56,3 @@ services:
     staticPublishPath: ./sites
     domains:
       - sites.iprha.fr
-  - type: web
-    name: gestion-iprha
-    runtime: static
-    buildCommand: python3 -m zipfile -e gestion.zip .
-    staticPublishPath: ./gestion
-    headers:
-      - path: /*
-        name: X-Frame-Options
-        value: DENY
-      - path: /*
-        name: X-Robots-Tag
-        value: noindex, nofollow
-      - path: /*
-        name: Referrer-Policy
-        value: same-origin
-    domains:
-      - gestion.iprha.fr
