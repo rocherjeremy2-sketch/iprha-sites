@@ -80,3 +80,10 @@ services:
     staticPublishPath: ./legal
     domains:
       - legal.iprha.fr
+  - type: web
+    name: outils-iprha
+    runtime: static
+    buildCommand: python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./outils
+    domains:
+      - outils.iprha.fr
