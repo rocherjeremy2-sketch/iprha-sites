@@ -1,65 +1,65 @@
-# Les trois sites de l'IPRHA sur Render (sites statiques). Le build décompresse sites.zip.
+# Les trois sites de l'IPRHA sur Render (sites statiques). Le build efface l'ancien dossier puis décompresse sites.zip (sinon un fichier retiré de l'archive reste en ligne).
 services:
   - type: web
     name: ankylo-games
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./ankylo-games && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./ankylo-games
     domains:
       - ankylo-games.iprha.fr
   - type: web
     name: boutique-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./boutique && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./boutique
     domains:
       - boutique.iprha.fr
   - type: web
     name: registres-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./registres && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./registres
     domains:
       - registres.iprha.fr
   - type: web
     name: ankylo-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./ankylo && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./ankylo
     domains:
       - ankylo.iprha.fr
   - type: web
     name: citadelle-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./citadelle && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./citadelle
     domains:
       - citadelle.iprha.fr
   - type: web
     name: agents-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./agents && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./agents
     domains:
       - agents.iprha.fr
   - type: web
     name: reception-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./reception && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./reception
     domains:
       - reception.iprha.fr
   - type: web
     name: sites-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./sites && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./sites
     domains:
       - sites.iprha.fr
   - type: web
     name: gestion-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e gestion.zip .
+    buildCommand: rm -rf ./gestion && python3 -m zipfile -e gestion.zip .
     staticPublishPath: ./gestion
     headers:
       - path: /*
@@ -76,14 +76,14 @@ services:
   - type: web
     name: legal-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./legal && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./legal
     domains:
       - legal.iprha.fr
   - type: web
     name: outils-iprha
     runtime: static
-    buildCommand: python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./outils && python3 -m zipfile -e sites.zip .
     staticPublishPath: ./outils
     domains:
       - outils.iprha.fr
