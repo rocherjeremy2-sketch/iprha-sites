@@ -87,3 +87,17 @@ services:
     staticPublishPath: ./outils
     domains:
       - outils.iprha.fr
+  - type: web
+    name: conseil-iprha
+    runtime: static
+    buildCommand: rm -rf ./conseil && python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./conseil
+    domains:
+      - conseil.iprha.fr
+  - type: web
+    name: formation-iprha
+    runtime: static
+    buildCommand: rm -rf ./formation && python3 -m zipfile -e sites.zip .
+    staticPublishPath: ./formation
+    domains:
+      - formation.iprha.fr
