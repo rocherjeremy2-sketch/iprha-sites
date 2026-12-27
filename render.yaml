@@ -3,7 +3,7 @@ services:
   - type: web
     name: ankylo-games
     runtime: static
-    buildCommand: rm -rf ./ankylo-games && python3 -m zipfile -e sites.zip .
+    buildCommand: rm -rf ./ankylo-games && python3 -m zipfile -e sites.zip . && cp -r ./ankylo-games-maj/. ./ankylo-games/
     staticPublishPath: ./ankylo-games
     domains:
       - ankylo-games.iprha.fr
