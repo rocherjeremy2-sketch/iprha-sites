@@ -1068,8 +1068,7 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
   <div class="sec">
     <div class="sec-tete"><div><p class="sur">Calendrier</p><h2>Les prochaines dates</h2></div></div>
     <div class="panneau" style="padding:26px 12px 28px"><div class="frise">
-      <div class="pt"><i></i><b>20 déc. 2026</b><span>Noël entre Ankylosaures : un cadeau chaque jour jusqu'au 25 décembre</span></div>
-      <div class="pt"><i></i><b>27 déc. 2026</b><span>Grand Tournoi : <span data-gt-monnaie>10 000</span> améthystes au champion</span></div>
+      <div class="pt"><i></i><b>21 févr. 2027</b><span>Grand Tournoi : <span data-gt-monnaie>10 000</span> améthystes au champion</span></div>
       <div class="pt"><i></i><b>6 mars 2027</b><span>Saison 1 et fin de la bêta</span></div>
       <div class="pt"><i></i><b>À venir</b><span>Ankylo-Mania et les échanges entre les deux jeux</span></div>
     </div></div>
@@ -1104,9 +1103,9 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
   <div class="sec deux">
     <div class="panneau">
       <div class="sec-tete" style="padding:16px 16px 6px"><h3>Actualités</h3></div>
-      <div class="actus">
+      <div class="actus" id="actus-accueil">
         <a class="actu" href="#ankyl-enquete"><span class="d">2 déc.</span><div><b>Ankyl-Enquête est sorti sur Google Play</b><span>La pré-saison a commencé : le Siège de l'IPRHA, le Train de l'Exposition et le Compétitif.</span></div></a>
-        <a class="actu" href="#ankyl-enquete"><span class="d">27 déc.</span><div><b>Le Grand Tournoi de la pré-saison</b><span>Gratuit, inscriptions dans le jeu. <span data-gt-monnaie>10 000</span> améthystes et la Coupe IPRHA au champion.</span></div></a>
+        <a class="actu" href="#ankyl-enquete"><span class="d">21 févr.</span><div><b>Le Grand Tournoi de la pré-saison</b><span>Gratuit, inscriptions dans le jeu. <span data-gt-monnaie>10 000</span> améthystes et la Coupe IPRHA au champion.</span></div></a>
         <a class="actu" href="#cours"><span class="d">2 déc.</span><div><b>Le Pack Gorgogne arrive</b><span>Le déguisement complet de la Gorgogne, en vente jusqu'au 6 mars.</span></div></a>
         <a class="actu" href="#ankyl-enquete"><span class="d">Bêta</span><div><b>Votre avis compte</b><span>Jusqu'à la Saison 1, chaque message de « Votre avis » est lu par l'équipe de l'IPRHA.</span></div></a>
       </div>
@@ -1246,7 +1245,7 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
     <div class="ae-titre"><p class="sur">Les récompenses de rang</p><h2>Les yeux de la pré-saison</h2><p class="chapeau">Atteignez un rang pendant la pré-saison et votre ankylo garde son œil, gravé de la pierre du rang, avec le palier atteint. Ils sont donnés à la fin de la pré-saison, le 6 mars.</p></div>
     <div class="yeux" id="yeux"></div>
 
-    <div class="ae-titre"><p class="sur">Le tournoi de la pré-saison</p><h2>Le Grand Tournoi du dimanche 27 décembre</h2></div>
+    <div class="ae-titre"><p class="sur">Le tournoi de la pré-saison</p><h2>Le Grand Tournoi du dimanche 21 février</h2></div>
     <div class="grand-tn panneau">
       <div class="gt-visuel"><img src="icones/plaques_coupe_champion.webp" alt="La Coupe IPRHA du Champion" width="160" height="160" data-wh loading="lazy" decoding="async"><div class="gt-rebours" id="gt-rebours"></div></div>
       <div class="gt-texte">
@@ -1263,14 +1262,14 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
     </div>
 
     <div class="ae-titre"><p class="sur">Le palmarès</p><h2>Les champions de l'IPRHA</h2></div>
-    <div class="palmares panneau"><div class="pal-l"><span class="pal-d">27 déc. 2026</span><b>Grand Tournoi de la pré-saison</b><span class="pal-n">Le premier nom sera gravé ici.</span></div><div class="pal-l vide"><span class="pal-d">11 nov. 2027</span><b>Le tournoi annuel</b><span class="pal-n">La Coupe gravée de l'année.</span></div></div>
+    <div class="palmares panneau"><div class="pal-l"><span class="pal-d">21 févr. 2027</span><b>Grand Tournoi de la pré-saison</b><span class="pal-n">Le premier nom sera gravé ici.</span></div><div class="pal-l vide"><span class="pal-d">21 nov. 2027</span><b>Le tournoi annuel</b><span class="pal-n">La Coupe gravée de l'année.</span></div></div>
 
     <div class="ae-titre"><p class="sur">Dès la Saison 1, le 6 mars 2027</p><h2>Les tournois de saison</h2></div>
     <div class="tournois">
       <article class="panneau tn"><span class="pastille">Chaque semaine</span><h3>L'hebdomadaire</h3><p>L'écusson de la saison, du grade I (toile) au grade V (fil d'or) selon votre place, et des points de saison : les 10 plus réguliers gagnent l'écharpe de la saison.</p></article>
       <article class="panneau tn"><span class="pastille">Chaque mois</span><h3>Le mensuel</h3><p>La massue couronnée de votre rang : la couronne de chêne du rang entoure votre massue.</p></article>
       <article class="panneau tn"><span class="pastille">Événements</span><h3>L'exceptionnel</h3><p>Des tournois à thème, annoncés dans les actualités du jeu.</p></article>
-      <article class="panneau tn"><span class="pastille fonce">Le 11 novembre</span><h3>L'annuel</h3><p>La Coupe gravée de l'année, le skin d'os d'or, et au podium les compagnons ankylo de bronze, d'argent et d'or.</p></article>
+      <article class="panneau tn"><span class="pastille fonce">Le 21 novembre</span><h3>L'annuel</h3><p>La Coupe gravée de l'année, le skin d'os d'or, et au podium les compagnons ankylo de bronze, d'argent et d'or.</p></article>
     </div>
     <div class="panneau capture large"><img src="captures/tournois.webp" alt="L'écran des tournois dans le jeu" loading="lazy" width="1100" height="618" data-wh decoding="async"><div><span class="sur">Dans le jeu</span><h3>Les tickets, l'arbre en direct et les récompenses</h3><p>Inscrivez-vous, suivez l'arbre en direct, suivez un joueur et regardez les salons diffusés, depuis l'écran Tournois.</p></div></div>
   </div>
@@ -1991,19 +1990,30 @@ const ACTUS_AE = [
   { d: '2026-12-02', f: '2027-03-06', t: 'Le Pack Gorgogne', p: 'Coiffe, œil, dos de pierre, horloge, jambes et compagnon : le déguisement complet, jusqu’au 6 mars.', img: 'icones/gorgone_coiffe.webp', tag: 'Pack', v: 1 },
   { d: '2026-12-09', f: '2026-12-16', t: 'La semaine du Gardien de nuit', p: 'La casquette et la lampe torche du Gardien, pour veiller sur les galeries endormies.', img: 'vignettes/gardien_casquette.webp', tag: 'Boutique', v: 1 },
   { d: '2026-12-20', f: '2026-12-26', t: 'Noël entre Ankylosaures', p: 'Du 20 au 25 décembre, un cadeau chaque jour : l’ensemble du Bonhomme de neige, pièce après pièce.', img: 'boutique_jour/bonhomme_chapeau.webp', tag: 'Événement', v: 1 },
-  { d: '2026-12-27', f: '2026-12-28', t: 'Le Grand Tournoi de la pré-saison', p: 'Gratuit, à 18 h : 10 000 améthystes et la Coupe IPRHA du Champion au vainqueur.', img: 'captures/tournois.webp', tag: 'Tournoi' },
   { d: '2026-12-31', f: '2027-01-02', t: 'Festoyons entre Ankylosaures !', p: 'La nuit du Nouvel An : un mode de fête sans Gorgogne, une tenue et un effet du Nouvel An.', img: 'captures/cour.webp', tag: 'Événement' },
   { d: '2027-02-07', f: '2027-02-15', t: 'La Saint-Valentin', p: 'Un mode à deux pour les amoureux : le smoking et la fronde de rose du Gentleman, l’effet cœur et l’œil cœur à la clé.', img: 'vignettes/smoking.webp', tag: 'Événement', v: 1 },
+  { d: '2027-02-21', f: '2027-02-22', t: 'Le Grand Tournoi de la pré-saison', p: 'Gratuit, à 18 h : 10 000 améthystes et la Coupe IPRHA du Champion au vainqueur.', img: 'captures/tournois.webp', tag: 'Tournoi' },
   { d: '2027-03-06', f: '2027-03-07', t: 'Saison 1 : le Louvre', p: 'Fin de la pré-saison : les yeux des rangs sont donnés, et le Louvre ouvre, au bout du Vortex.', img: 'interface/louvre.webp', tag: 'Saison' },
 ];
+// (27/12) les nouvelles écrites dans le jeu (le tableau de liège) paraissent aussi ici : même source, rien à recopier
+let ACTUS_JEU = [];
+function lireActusJeu() {
+  return fetch(SUPABASE + '/rest/v1/ae_actualites?select=id,famille,date,titre,texte,image,lien_vers&order=date.desc,id.asc&limit=12', { headers: { apikey: CLE } }).then((x) => (x.ok ? x.json() : [])).then((L) => {
+    if (!Array.isArray(L) || !L.length) return;
+    ACTUS_JEU = L.filter((n) => n && n.titre && /^\d{4}-\d{2}-\d{2}$/.test(n.date || '')).map((n) => ({ e: 'neuf', d: n.date, t: n.titre, p: n.texte || '', img: n.image || 'captures/cour.webp', tag: n.famille === 'iprha' ? 'IPRHA' : 'Ankyl-Enquête', url: /^https:\/\//.test(n.lien_vers || '') ? n.lien_vers : '' }));
+    rendreActus(); const A = $('actus-accueil'); if (!A) return; const fin = A.lastElementChild;
+    A.replaceChildren(...ACTUS_JEU.slice(0, 3).map((n) => { const a = el('a', 'actu'); a.href = n.url || '#ankyl-enquete'; if (n.url) { a.target = '_blank'; a.rel = 'noopener'; } const x = el('div'); x.append(el('b', '', n.t), el('span', '', n.p.length > 150 ? n.p.slice(0, 147).replace(/[\s.,;:!?]+\S*$/, '') + '…' : n.p)); a.append(el('span', 'd', dateCourte(n.d)), x); return a; }), ...(fin ? [fin] : []));
+  }).catch(() => {});
+}
 function etatActu(a) { const n = AUJ().getTime(); return n < J(a.d) ? 'bientot' : n < J(a.f) ? 'encours' : 'passe'; }
 function rendreActus() {
-  const L = ACTUS_AE.map((a) => Object.assign({ e: etatActu(a) }, a)).filter((a) => a.e !== 'passe');
-  const une = L.find((a) => a.e === 'encours') || L[0]; const autres = L.filter((a) => a !== une).slice(0, 4);
+  const vues = ACTUS_JEU.map((n) => n.t.slice(0, 24)), dates = ACTUS_AE.map((a) => Object.assign({ e: etatActu(a) }, a)).filter((a) => a.e !== 'passe' && !vues.includes(a.t.slice(0, 24)) && !(ACTUS_JEU.length && a.tag === 'Sortie'));
+  const L = ACTUS_JEU.slice(0, 3).concat(dates.filter((a) => a.e === 'encours'), dates.filter((a) => a.e === 'bientot'));
+  const une = L[0]; const autres = L.filter((a) => a !== une).slice(0, 4);
   const Z = $('actu-ae'); Z.replaceChildren();
   if (!une) return;
   const g = el('article', 'panneau actu-une'); const fig = el('div', 'au-img' + (une.v ? ' vig' : '')); const im = el('img'); im.src = une.img; im.alt = ''; fig.append(im);
-  const tx = el('div', 'au-t'); tx.append(el('span', 'pastille' + (une.e === 'encours' ? ' fonce' : ''), une.e === 'encours' ? 'En ce moment' : 'Bientôt'), el('span', 'sur', dateCourte(une.d) + (une.f && J(une.f) - J(une.d) > 2 * 864e5 ? ' → ' + dateCourte(une.f) : '') + ' · ' + une.tag), el('h3', '', une.t), el('p', '', une.p));
+  const tx = el('div', 'au-t'); tx.append(el('span', 'pastille' + (une.e === 'encours' || une.e === 'neuf' ? ' fonce' : ''), une.e === 'neuf' ? 'Nouveau' : une.e === 'encours' ? 'En ce moment' : 'Bientôt'), el('span', 'sur', dateCourte(une.d) + (une.f && J(une.f) - J(une.d) > 2 * 864e5 ? ' → ' + dateCourte(une.f) : '') + ' · ' + une.tag), el('h3', '', une.t), el('p', '', une.p));
   g.append(fig, tx);
   const l = el('div', 'actu-liste'); autres.forEach((a) => { const c = el('article', 'panneau actu-p'); const i = el('div', 'ap-img' + (a.v ? ' vig' : '')); const m = el('img'); m.src = a.img; m.alt = ''; m.loading = 'lazy'; i.append(m); const t = el('div'); t.append(el('span', 'sur', dateCourte(a.d) + ' · ' + (a.e === 'encours' ? 'en ce moment' : a.tag)), el('b', '', a.t), el('p', '', a.p)); c.append(i, t); l.append(c); });
   Z.append(g, l);
@@ -2051,7 +2061,7 @@ function rendreDirect() {
   D.append(ligne('Parties classées', REPART ? fmt(REPART.parties_competitif) : '—'));
   D.append(ligne(avant ? 'Première carte du jour' : 'Carte du jour', NOM_CARTE[avant ? 'train' : cdj], avant ? 'le 2 décembre' : 'demain : ' + NOM_CARTE[carteDuJour(new Date(Date.now() + 864e5))].replace(/^Le /, 'le ')));
   const rb = reboursAE('2027-03-06T00:00:00+01:00'); D.append(ligne('Fin de la pré-saison', rb ? rb[0] + ' j ' + rb[1] + ' h' : 'terminée', 'le 6 mars 2027'));
-  const g = reboursAE('2026-12-27T18:00:00+01:00'); const G = $('gt-rebours'); G.replaceChildren(); if (g) { [[g[0], 'jours'], [g[1], 'heures'], [g[2], 'min']].forEach(([n, l]) => { const x = el('div'); x.append(el('b', '', String(n).padStart(2, '0')), el('span', '', l)); G.append(x); }); }
+  const g = reboursAE('2027-02-21T18:00:00+01:00'); const G = $('gt-rebours'); G.replaceChildren(); if (g) { [[g[0], 'jours'], [g[1], 'heures'], [g[2], 'min']].forEach(([n, l]) => { const x = el('div'); x.append(el('b', '', String(n).padStart(2, '0')), el('span', '', l)); G.append(x); }); }
 }
 async function rendreClassement() {
   const C = $('classement'); C.replaceChildren();
@@ -2303,13 +2313,13 @@ const ROUTE = [
     { d: '2 → 9 déc.', t: 'L’Expert en Faux', p: 'L’ensemble de la semaine dans la boutique.', img: 'vignettes/expert_costume.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-02', b: '2026-12-09' },
     { d: '9 → 16 déc.', t: 'Le Gardien de nuit', p: 'Casquette et lampe torche, pour les rondes de nuit.', img: 'vignettes/gardien_casquette.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-09', b: '2026-12-16' },
     { d: '20 → 25 déc.', t: 'Noël entre Ankylosaures', p: 'Un cadeau chaque jour : pièce après pièce, l’ensemble du Bonhomme de neige.', tag: 'Événement', c: 'var(--g4)', a: '2026-12-20', b: '2026-12-26' },
-    { d: '27 déc. · 18 h', t: 'Le Grand Tournoi', p: '10 000 améthystes et la Coupe IPRHA du Champion.', img: 'icones/plaques_coupe_champion.webp', tag: 'Tournoi', c: 'var(--or)', a: '2026-12-27', b: '2026-12-28' } ,
     { d: '31 déc. → 1er janv.', t: 'Festoyons entre Ankylosaures !', p: 'Le Nouvel An : un mode de fête, sans Gorgogne, juste pour célébrer ensemble, avec une tenue et un effet du Nouvel An.', tag: 'Événement', c: 'var(--g4)', a: '2026-12-31', b: '2027-01-02' } ] },
   { m: 'Janvier 2027', ev: [
     { d: 'Tout le mois', t: 'Le Compétitif continue', p: 'Grimpez les rangs : chaque palier compte pour l’œil du 6 mars.', img: 'icones/am_rubis_p3.webp', tag: 'Compétitif', c: 'var(--g4)', a: '2027-01-01', b: '2027-02-01' },
     { d: 'Chaque jour', t: 'La boutique du jour', p: 'Six objets du vestiaire, renouvelés chaque nuit à minuit : à suivre en direct plus bas.', img: 'vignettes/cambrioleur_loup.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-02', b: '2027-03-06' } ] },
   { m: 'Février 2027', ev: [
-    { d: '7 → 14 févr.', t: 'La Saint-Valentin', p: 'Un mode qui se joue à deux, une évasion pour les amoureux : les tenues du Gentleman et l’effet cœur à la clé, et l’œil cœur, qu’on ne porte qu’en partie avec celui ou celle avec qui on l’a gagné.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-07', b: '2027-02-15' } ] },
+    { d: '7 → 14 févr.', t: 'La Saint-Valentin', p: 'Un mode qui se joue à deux, une évasion pour les amoureux : les tenues du Gentleman et l’effet cœur à la clé, et l’œil cœur, qu’on ne porte qu’en partie avec celui ou celle avec qui on l’a gagné.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-07', b: '2027-02-15' },
+    { d: '21 févr. · 18 h', t: 'Le Grand Tournoi', p: '10 000 améthystes et la Coupe IPRHA du Champion.', img: 'icones/plaques_coupe_champion.webp', tag: 'Tournoi', c: 'var(--or)', a: '2027-02-21', b: '2027-02-22' } ] },
   { m: 'Mars 2027', ev: [
     { d: '6 mars', t: 'Fin de la pré-saison', p: 'Les yeux des rangs sont donnés aux classés.', img: 'icones/presaison_oeil_amethyste_p5.webp', tag: 'Récompenses', c: 'var(--g5)', a: '2027-03-06', b: '2027-03-07' },
     { d: '6 mars', t: 'Saison 1 : le Louvre', p: 'La première carte du Vortex, un nouvel arbre, les tournois de saison.', img: 'interface/louvre.webp', tag: 'Saison 1', c: 'var(--marine)', a: '2027-03-06', b: '2027-06-01', photo: 1 } ] },
@@ -2318,7 +2328,7 @@ function rendreSaison() {
   const deb = J('2026-12-02T00:00:00+01:00'), fin = J('2027-03-06T00:00:00+01:00'), n = Date.now();
   const pc = Math.max(0, Math.min(100, (n - deb) / (fin - deb) * 100)); const jour = Math.max(0, Math.ceil((n - deb) / 864e5)); const total = Math.round((fin - deb) / 864e5);
   const A = $('ss-avance'); A.replaceChildren(); const b = el('div', 'ss-b'); const i = el('i'); i.style.width = pc + '%'; b.append(i);
-  A.append(el('span', 'sur', n < deb ? 'Ouverture dans ' + Math.ceil((deb - n) / 864e5) + ' jours' : n < fin ? 'Jour ' + jour + ' sur ' + total : 'Terminée'), b, (() => { const x = el('div', 'ss-dates'); x.append(el('span', '', '2 déc.'), el('span', '', '27 déc. · Tournoi'), el('span', '', '6 mars')); return x; })());
+  A.append(el('span', 'sur', n < deb ? 'Ouverture dans ' + Math.ceil((deb - n) / 864e5) + ' jours' : n < fin ? 'Jour ' + jour + ' sur ' + total : 'Terminée'), b, (() => { const x = el('div', 'ss-dates'); x.append(el('span', '', '2 déc.'), el('span', '', '21 févr. · Tournoi'), el('span', '', '6 mars')); return x; })());
   const R = el('div', 'rt-liste');
   ROUTE.forEach((M) => { const bloc = el('section', 'rt-bloc'); bloc.append(el('h3', 'rt-m', M.m)); const ul = el('ol', 'rt-l');
     M.ev.forEach((e) => { const etat = n < J(e.a) ? '' : n < J(e.b) ? ' encours' : ' passe'; const li = el('li', 'rt-r' + etat); li.style.setProperty('--c', e.c);
@@ -2336,7 +2346,7 @@ function rendreArbre() {
 }
 const ARBRE = {"cases": [{"k": "A", "c": 0, "r": 1, "o": "arbre_blouse", "nom": "Blouse d’agent de certification", "court": "Blouse d’agent", "g": 1, "cond": "Offerte à l’achat"}, {"k": "B", "c": 1, "r": 0, "o": "arbre_lunettes", "nom": "Lunettes d’expertise", "g": 1, "cond": "Jouer 3 parties"}, {"k": "C", "c": 1, "r": 2, "m": 300, "cond": "1 h de jeu"}, {"k": "D", "c": 2, "r": 0, "o": "arbre_eprouvette", "nom": "Éprouvette", "g": 2, "cond": "10 tâches au Siège"}, {"k": "E", "c": 2, "r": 1, "m": 400, "cond": "Gagner 3 parties en Ankylo"}, {"k": "F", "c": 2, "r": 2, "o": "arbre_billet", "nom": "Billet poinçonné", "g": 2, "cond": "5 parties dans le Train"}, {"k": "G", "c": 3, "r": 0, "o": "arbre_tampon", "nom": "Tampon Certifié", "g": 3, "cond": "Démasquer 2 gorgognes"}, {"k": "H", "c": 3, "r": 1, "m": 500, "cond": "3 h de jeu"}, {"k": "I", "c": 3, "r": 2, "o": "arbre_casquette", "nom": "Casquette de chef de train", "court": "Casquette de chef", "g": 3, "cond": "Gagner 3 parties en Gorgogne"}, {"k": "J", "c": 4, "r": 0, "o": "arbre_lanterne", "nom": "Lanterne du quai", "g": 3, "cond": "Réparer 5 sabotages"}, {"k": "K", "c": 4, "r": 2, "o": "arbre_sifflet", "nom": "Sifflet du chef de gare", "court": "Sifflet de gare", "g": 2, "cond": "5 h de jeu"}, {"k": "L", "c": 5, "r": 0, "m": 600, "cond": "Gagner 10 parties"}, {"k": "M", "c": 5, "r": 1, "o": "arbre_valise", "nom": "Valise de l’Exposition", "court": "Valise de l’Expo", "g": 4, "cond": "Toutes les tâches du Train"}, {"k": "N", "c": 5, "r": 2, "m": 700, "cond": "8 h de jeu"}, {"k": "O", "c": 6, "r": 1, "o": "arbre_locomotive", "nom": "La Locomotive", "g": 5, "cond": "Ouvrir une case voisine"}], "liens": [["A", "B"], ["A", "C"], ["B", "D"], ["B", "E"], ["C", "F"], ["D", "G"], ["E", "H"], ["F", "I"], ["G", "J"], ["H", "M"], ["I", "K"], ["J", "L"], ["K", "N"], ["L", "O"], ["M", "O"], ["N", "O"]]};
 
-rendreActus(); rendreEchelle(); simuler2(); rendreDirect(); plan(); legendePlan(); rendreSaison(); rendreClassement(); chargerStatsAE();
+rendreActus(); lireActusJeu(); rendreEchelle(); simuler2(); rendreDirect(); plan(); legendePlan(); rendreSaison(); rendreClassement(); chargerStatsAE();
 setInterval(rendreDirect, 60000);
 
 // ---------- la boutique du jour, en direct (même programmation que le jeu : presaison.json)
@@ -2362,7 +2372,7 @@ function rendreBJ() {
 async function accueil() {
   let s = null; try { s = await rpc('stats_jeu', { p_jeu: 'ankyl_enquete' }); } catch (e) { s = null; }
   const j1 = Math.max(0, Math.ceil((new Date('2027-03-06T00:00:00+01:00') - new Date()) / 864e5));
-  $('chiffres-cles').replaceChildren(...[['Joueurs inscrits', s ? fmt(s.joueurs) : '0', s ? fmt(s.actifs_7j) + ' actifs cette semaine' : 'les compteurs démarrent le 2 déc.'], ['Parties jouées', s ? fmt(s.parties) : '0', s ? fmt(s.parties_24h) + ' ces dernières 24 h' : 'les compteurs démarrent le 2 déc.'], ['Tournois à venir', s ? fmt(s.tournois_a_venir) : '2', 'dont le Grand Tournoi du 27 déc.'], ['Avant la Saison 1', fmt(j1) + ' j', 'le 6 mars 2027']].map(([l, v, d]) => { const x = el('div'); x.append(el('span', '', l), el('b', '', v), el('small', '', d)); return x; }));
+  $('chiffres-cles').replaceChildren(...[['Joueurs inscrits', s ? fmt(s.joueurs) : '0', s ? fmt(s.actifs_7j) + ' actifs cette semaine' : 'les compteurs démarrent le 2 déc.'], ['Parties jouées', s ? fmt(s.parties) : '0', s ? fmt(s.parties_24h) + ' ces dernières 24 h' : 'les compteurs démarrent le 2 déc.'], ['Tournois à venir', s ? fmt(s.tournois_a_venir) : '2', 'dont le Grand Tournoi du 21 févr.'], ['Avant la Saison 1', fmt(j1) + ' j', 'le 6 mars 2027']].map(([l, v, d]) => { const x = el('div'); x.append(el('span', '', l), el('b', '', v), el('small', '', d)); return x; }));
 }
 
 // Grand Tournoi : la récompense en améthystes est lue en base (table publique « tournois »), le texte du site sert de repli
