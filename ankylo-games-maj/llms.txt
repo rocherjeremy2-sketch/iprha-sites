@@ -1,0 +1,40 @@
+# Ankylo Games (ankylo-games.iprha.fr)
+> Le site des jeux de l'IPRHA (Institut de Protection des Réalisations Humaines Attestées).
+
+- Ankyl-Enquête : jeu d'enquête et de bluff à la voix, tiré de la série animée Les Aventures d'Ankylo. Une Gorgogne a pris l'apparence d'un ankylosaure et s'est glissée parmi les agents de l'Institut ; les joueurs doivent la démasquer.
+- Sortie : 2 décembre 2026 sur Google Play (Android), gratuit. Se joue aussi sans rien installer, dans le navigateur, sur iPhone, iPad, Windows et Mac : https://ankyl-enquete.pages.dev/ Pré-saison sur deux cartes (le Siège de l'IPRHA, le Train de l'Exposition), Saison 1 le 6 mars 2027.
+- Modes : Classique, Compétitif (six rangs, de l'Argile à l'Améthyste), tournois (Grand Tournoi le 27 décembre 2026), modes Fun, parties privées.
+- Cours des objets : valeur d'échange des objets revendables du jeu.
+- Compte IPRHA : un seul compte pour les jeux, la Boutique IPRHA et les sites de l'Institut.
+- But : sensibiliser les jeunes aux contenus fabriqués qui imitent le réel, en apprenant à chercher des preuves.
+
+Liens : https://www.iprha.fr · https://ankylo.iprha.fr (la série) · https://boutique.iprha.fr · https://registres.iprha.fr · https://sites.iprha.fr
+
+## Vos questions sur Ankylo Games (https://ankylo-games.iprha.fr/questions.html)
+
+### Qu'est-ce qu'Ankyl-Enquête ?
+Ankyl-Enquête est le jeu d'enquête et de bluff de l'IPRHA, tiré de la série Les Aventures d'Ankylo. Une Gorgogne a pris l'apparence d'un ankylosaure et s'est glissée parmi les agents de l'Institut : accomplissez vos tâches, réunissez-vous, débattez à voix haute et votez pour la démasquer.
+
+### Quand sort Ankyl-Enquête ?
+Ankyl-Enquête sort le 2 décembre 2026 sur Google Play. La pré-saison se joue sur deux cartes, le Siège de l'IPRHA et le Train de l'Exposition, jusqu'à la Saison 1, le 6 mars 2027.
+
+### Ankyl-Enquête est-il gratuit ?
+Oui, le jeu se télécharge gratuitement sur Google Play. Des packs et l'arbre de saison sont proposés en option ; les objets ne s'obtiennent jamais au hasard.
+
+### Faut-il un micro pour jouer ?
+Le vocal est au cœur du jeu : vocal de proximité pendant la partie et réunion à voix haute. Le micro ne s'ouvre que si vous l'autorisez, et des parties sans vocal sont aussi proposées.
+
+### Comment fonctionne le Compétitif ?
+Chaque partie classée rapporte ou retire des points. Six rangs, de l'Argile à l'Améthyste, chacun en cinq paliers : la couronne du rang grandit avec vous. L'Améthyste V est réservée aux 225 meilleurs joueurs.
+
+### Quand a lieu le Grand Tournoi de la pré-saison ?
+Le 27 décembre 2026. Les tournois s'ouvrent depuis l'écran Tournois du jeu, où l'on peut s'inscrire, suivre l'arbre en direct et regarder les salons diffusés.
+
+### Qu'est-ce que le cours des objets ?
+La page Cours des objets suit la valeur d'échange, en améthystes, de chaque objet revendable : derniers prix, moyennes, variations et nombre d'échanges. Les récompenses de Compétitif, de tournois et de parrainage ne s'échangent pas.
+
+### Qu'est-ce que le compte IPRHA ?
+Un compte unique pour les jeux, la Boutique IPRHA et les sites de l'Institut : vos exploits, vos objets et votre parrainage vous suivent. Connexion avec Google ou par e-mail.
+
+### Puis-je recevoir un vrai objet pour mes exploits en jeu ?
+Oui. Sur boutique.iprha.fr, chaque exploit d'Ankyl-Enquête débloque un objet réel, fabriqué par des artisans aux couleurs de l'IPRHA, au prix joueur si l'exploit est vérifié sur votre compte.
