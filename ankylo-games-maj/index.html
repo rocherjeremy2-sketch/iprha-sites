@@ -143,6 +143,23 @@ main > section { padding-block: 34px 70px; }
 .oj.moi { background: var(--papier2); } .oj.moi::after { content: "Votre appareil"; position: absolute; top: 0; right: 0; padding: 6px 12px 7px; border-radius: 0 0 0 10px; background: var(--or); color: #fff; font: 700 11px/1 var(--corps); letter-spacing: .05em; }
 .ou-jouer.trie { grid-template-rows: 1fr; } .oj-note { margin: 12px 4px 0; color: var(--doux); font-size: 14px; } .oj-page { margin: 18px 0 6px; }
 @media (max-width: 860px) { .ou-jouer { grid-template-columns: 1fr; } .oj { border-left: 0; border-top: 1px solid var(--ligne); padding: 20px 18px; } .oj:first-child { border-top: 0; } .oj.moi { order: -1; border-top: 0; } }
+@font-face { font-family: "Zilla TH"; font-weight: 700; font-display: swap; src: url(hiver/zilla.woff2) format("woff2"); }
+.th-fl { display: flex; gap: 8px; align-self: end; } .th-fl button { width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--marine); color: #fff; font: 400 30px/1 var(--corps); cursor: pointer; padding: 0 0 4px; } .th-fl button:hover { background: #17176b; } .th-fl button:focus-visible, .th-l:focus-visible { outline: 3px solid var(--or); outline-offset: 3px; }
+.th { position: relative; border-radius: 22px; overflow: hidden; color: #fff; background: #1b0f45 url(hiver/loin.webp) 50% 0 / auto 100%; box-shadow: 0 18px 40px rgba(0,0,51,.22); --w: clamp(270px, 74vw, 440px); }
+.th::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #140a38b0, #3a1c7a40 45%, #12082f 86%); }
+.th-l { position: relative; display: flex; align-items: flex-end; margin: 0; padding: 22px 0 14px 26px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; } .th-l::-webkit-scrollbar { display: none; }
+.th-l > li { flex: none; width: var(--w); scroll-snap-align: center; position: relative; display: grid; grid-template-rows: auto auto 126px; }
+.th-l > li.th-loco { width: calc(var(--w) * .811); scroll-snap-align: start; } .th-loco img { width: 100%; height: auto; display: block; }
+.th-d { justify-self: center; margin-bottom: 9px; padding: 7px 16px 8px; border-radius: 9px; background: linear-gradient(180deg, #2b4699, #1a2c6d); box-shadow: 0 0 0 2px #fff3d6, 0 5px 12px rgba(0,0,0,.45); font: 700 clamp(15px, 2.1vw, 19px)/1.1 "Zilla TH", Georgia, serif; letter-spacing: .02em; white-space: nowrap; }
+.th-v { position: relative; aspect-ratio: 1043 / 776; margin: 0 -1px; } .th-v .w { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+.th-v .f { position: absolute; left: 12.2%; right: 9%; top: 20.6%; bottom: 12.4%; background-size: cover; background-position: 50% 45%; background-color: #180a3c; border-radius: 3%; }
+.th-n { position: absolute; z-index: 3; left: 9%; right: 6%; top: 8.4%; height: 11.6%; display: grid; place-items: center; font: 700 calc(var(--w) * .058)/1 "Zilla TH", Georgia, serif; white-space: nowrap; } .th-n b { font-weight: 700; background: linear-gradient(180deg, #ffeeb0, #f0b94a 60%, #c98524); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.th-l > li::after { content: ""; position: absolute; left: 0; right: -1px; bottom: 126px; height: 15px; background: url(hiver/rail.webp) 0 0 / auto 15px repeat-x; z-index: 1; transform: translateY(12px); }
+.th-l > li.th-loco .th-t { margin: 0; grid-row: 3; } .th-l > li.th-loco img { grid-row: 2; margin-bottom: -4px; } .th-l > li.th-loco::after { left: -40px; } .th-l > li.th-fin::after { right: -40px; }
+.th-t { margin: 26px 8% 0 11%; font-size: 15.5px; line-height: 1.4; color: #f1e8ff; text-wrap: balance; text-align: center; } .th-t span { display: block; }
+.th-la .th-d { background: linear-gradient(180deg, #d8433f, #9c1f24); } .th-ciel .f { background: radial-gradient(ellipse 70% 7% at 50% 45%, #fff 0, #d79bff 22%, #8b3cf0 48%, transparent 100%), radial-gradient(ellipse at 50% 45%, #5b1fb8, #24095f 70%); }
+.th-l > li.th-fin { width: calc(var(--w) * 1.15); } .th-fin .th-v { aspect-ratio: 1199 / 776; margin: 0; } .th-fin .f { inset: 0; border-radius: 0; background-position: 62% 40%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%), linear-gradient(180deg, transparent, #000 24%); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 30%), linear-gradient(180deg, transparent, #000 24%); mask-composite: intersect; } .th-fin .th-n { top: auto; bottom: 12%; height: auto; font-size: calc(var(--w) * .13); filter: drop-shadow(0 3px 8px #12053a); }
+@media (max-width: 640px) { .th-l { padding: 18px 14px 20px; } .th-t { font-size: 15px; } }
 .hero .boutons { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 4px; }
 .compte-rebours { display: flex; gap: 10px; margin-top: 6px; }
 .cr { background: rgba(255,255,255,.1); box-shadow: inset 0 0 0 1px rgba(255,255,255,.25); border-radius: 10px; padding: 8px 12px; text-align: center; min-width: 58px; }
@@ -1085,14 +1102,20 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
     <p class="oj-note">Le jeu est gratuit partout. Avec le même compte IPRHA, vous retrouvez vos objets et votre progression sur tous vos appareils.</p>
   </div>
   <div class="sec">
-    <div class="sec-tete"><div><p class="sur">Calendrier</p><h2>Les prochaines dates</h2></div></div>
-    <div class="panneau" style="padding:26px 12px 28px"><div class="frise">
-      <div class="pt"><i></i><b>21 févr. 2027</b><span>Grand Tournoi : <span data-gt-monnaie>10 000</span> améthystes au champion</span></div>
-      <div class="pt"><i></i><b>6 mars 2027</b><span>Saison 1 et fin de la bêta</span></div>
-      <div class="pt"><i></i><b>À venir</b><span>Ankylo-Mania et les échanges entre les deux jeux</span></div>
-    </div></div>
+    <div class="sec-tete"><div><p class="sur">Avant la Saison 1</p><h2>Le train de l’hiver</h2></div><div class="th-fl"><button type="button" data-th="-1" aria-label="Wagon précédent">‹</button><button type="button" data-th="1" aria-label="Wagon suivant">›</button></div></div>
+    <div class="th" data-train></div>
   </div>
 
+
+  <a class="bq-banniere ae-porte" href="ankyl-enquete/">
+    <div class="bq-fond" style="background-image:url('ankyl-enquete/ae/e1_toit.webp')"></div>
+    <div class="bq-texte">
+      <span class="sur">Ankyl-Enquête · Le site du jeu</span>
+      <h2>Une nuit au Siège, une lanterne à la main.</h2>
+      <p>Un ankylosaure a été changé en statue. Descendez dans le Siège, étage par étage, trouvez trois indices, et votez.</p>
+      <span class="b bq-bouton">Mener l’enquête <i aria-hidden="true">→</i></span>
+    </div>
+  </a>
 
   <a class="bq-banniere" href="https://boutique.iprha.fr" target="_blank" rel="noopener">
     <div class="bq-fond" style="background-image:url('interface/boutique_banniere.webp')"></div>
@@ -1314,7 +1337,8 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
     </div>
 
     <div class="ae-titre"><p class="sur">La feuille de route</p><h2>Les événements de la pré-saison</h2><p class="chapeau">Les dates à retenir, mois par mois : les semaines de la boutique, les fêtes, le tournoi et la fin de la pré-saison.</p></div>
-    <div class="route" id="route"></div>
+    <div class="th" data-train></div>
+      <div class="route" id="route"></div>
 
     <div class="ae-titre"><p class="sur">En direct</p><h2>La boutique du jour</h2><p class="chapeau">Les six objets du vestiaire en vente aujourd'hui dans le jeu, renouvelés chaque nuit à minuit (heure de Paris).</p></div>
     <div class="bj panneau" id="bj"></div>
@@ -1456,6 +1480,33 @@ dialog.fen-compte::backdrop { background: rgba(0,0,30,.45); }
 <!-- ================= STATISTIQUES D'UN OBJET ================= -->
 <section data-vue="objet" hidden><div class="env" id="stats"></div></section>
 </main>
+<script>
+// (31/12/2026) le train de l'hiver : la locomotive, un wagon par rendez-vous, la Saison 1 au bout. Les mêmes images que dans le jeu.
+(function () {
+  var J = function (t) { return new Date(t + 'T00:00:00+01:00').getTime(); }, n = Date.now();
+  var L = [
+    ['neige', 'GUERRE DE NEIGE', 'JUSQU’À LA SAISON 1', ['Six contre six, sur le toit du Train.'], '2026-12-28', '2027-03-06'],
+    ['galette', 'LA GALETTE DES ROIS', 'DU 6 AU 15 JANVIER', ['Choisissez votre part de galette.', 'Qui a la fève devient le Roi… et il décide qui est éliminé.'], '2027-01-06', '2027-01-16'],
+    ['ciel', '? ? ?', 'VENDREDI 15 JANVIER', ['Ce jour-là, levez les yeux.'], '2027-01-15', '2027-01-16'],
+    ['crepe', 'LA CHANDELEUR', 'DU 1er AU 5 FÉVRIER', ['Gardez votre crêpe sur la tête toute la partie.', 'Si elle tombe, vous devenez un fantôme.'], '2027-02-01', '2027-02-06'],
+    ['lunaire', 'NOUVEL AN LUNAIRE', 'DU 6 AU 8 FÉVRIER', ['Trois jours de fête et de lanternes.'], '2027-02-06', '2027-02-09'],
+    ['bal', 'LE BAL MASQUÉ', 'DU 9 AU 13 FÉVRIER', ['Tout le monde a le même masque.', 'Reconnaissez vos amis à leur voix.'], '2027-02-09', '2027-02-14'],
+    ['coeurs', 'LA FÊTE DES CŒURS', 'DU 14 AU 21 FÉVRIER', ['À deux : l’un joue le jour, l’autre la nuit.', 'Un fil de lumière vous relie.'], '2027-02-14', '2027-02-22'],
+    ['tournoi', 'LE GRAND TOURNOI', '21 FÉVRIER, 18 H', ['La Coupe et 10 000 améthystes.', 'Et un tournoi chaque samedi à 18 h, dès le 9 janvier.'], '2027-02-21', '2027-02-22'],
+    ['fin', 'SAISON 1', '6 MARS', [], '2027-03-06', '2027-06-01']];
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; }
+  function img(src, c, a, w, h) { var i = el('img', c); i.src = src; i.alt = a || ''; i.width = w; i.height = h; i.loading = 'lazy'; i.decoding = 'async'; return i; }
+  document.querySelectorAll('[data-train]').forEach(function (Z) {
+    var U = el('ol', 'th-l'), lo = el('li', 'th-loco'); U.tabIndex = 0; U.setAttribute('aria-label', 'Le programme de l’hiver, wagon par wagon'); lo.append(img('hiver/loco.webp', '', '', 846, 368), el('div', 'th-t')); lo.setAttribute('aria-hidden', 'true'); U.append(lo); var but = null, prochain = null;
+    L.forEach(function (e) { var la = n >= J(e[4]) && n < J(e[5]), li = el('li', (e[0] === 'fin' ? 'th-fin' : e[0] === 'ciel' ? 'th-ciel' : '') + (la ? ' th-la' : '')); if (n >= J(e[5])) return;
+      var v = el('div', 'th-v'), f = el('div', 'f'), nom = el('div', 'th-n'), t = el('div', 'th-t'); if (e[0] !== 'ciel') f.style.backgroundImage = 'url(hiver/' + (e[0] === 'fin' ? 'vortex' : e[0]) + '.webp)'; nom.append(el('b', '', e[1])); v.append(f, nom); if (e[0] !== 'fin') v.append(img('hiver/wagon.webp', 'w', '', 1043, 776)); e[3].forEach(function (x) { t.append(el('span', '', x)); });
+      li.append(el('span', 'th-d', la ? 'EN CE MOMENT' : e[2]), v, t); U.append(li); if (la && e[0] !== 'neige') but = but || li; if (!la && !prochain) prochain = li; });
+    Z.append(U); var place = function (li, doux) { if (li) U.scrollTo({ left: li.offsetLeft - (U.clientWidth - li.offsetWidth) / 2, behavior: doux ? 'smooth' : 'auto' }); };
+    if (but) new IntersectionObserver(function (E, o) { if (E[0].isIntersecting) { o.disconnect(); place(but, true); } }).observe(Z);
+    var sec = Z.closest('.sec'); if (sec) sec.querySelectorAll('[data-th]').forEach(function (b) { b.addEventListener('click', function () { var M = [].slice.call(U.children), c = U.scrollLeft + U.clientWidth / 2, k = 0, d = 1e9; M.forEach(function (li, i) { var q = Math.abs(li.offsetLeft + li.offsetWidth / 2 - c); if (q < d) { d = q; k = i; } }); place(M[Math.max(0, Math.min(M.length - 1, k + (+b.dataset.th)))], true); }); });
+  });
+})();
+</script>
 <script>
 // (31/12/2026) « Jouer maintenant » mène au bon endroit selon l'appareil : Google Play sur Android, la page du jeu sur iPhone et iPad, le jeu lui-même sur ordinateur
 (function () { var u = navigator.userAgent || '', a = /Android/i.test(u) ? 'android' : /iPhone|iPad|iPod/i.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1) ? 'iphone' : 'ordi';
@@ -2023,10 +2074,16 @@ const ACTUS_AE = [
   { d: '2026-12-02', f: '2027-03-06', t: 'Le Pack Gorgogne', p: 'Coiffe, œil, dos de pierre, horloge, jambes et compagnon : le déguisement complet, jusqu’au 6 mars.', img: 'icones/gorgone_coiffe.webp', tag: 'Pack', v: 1 },
   { d: '2026-12-09', f: '2026-12-16', t: 'La semaine du Gardien de nuit', p: 'La casquette et la lampe torche du Gardien, pour veiller sur les galeries endormies.', img: 'vignettes/gardien_casquette.webp', tag: 'Boutique', v: 1 },
   { d: '2026-12-20', f: '2026-12-26', t: 'Noël entre Ankylosaures', p: 'Du 20 au 25 décembre, un cadeau chaque jour : l’ensemble du Bonhomme de neige, pièce après pièce.', img: 'boutique_jour/bonhomme_chapeau.webp', tag: 'Événement', v: 1 },
-  { d: '2026-12-31', f: '2027-01-02', t: 'Festoyons entre Ankylosaures !', p: 'La nuit du Nouvel An : un mode de fête sans Gorgogne, une tenue et un effet du Nouvel An.', img: 'captures/cour.webp', tag: 'Événement' },
-  { d: '2027-02-07', f: '2027-02-15', t: 'La Saint-Valentin', p: 'Un mode à deux pour les amoureux : le smoking et la fronde de rose du Gentleman, l’effet cœur et l’œil cœur à la clé.', img: 'vignettes/smoking.webp', tag: 'Événement', v: 1 },
+  { d: '2026-12-31', f: '2027-01-02', t: 'Festoyons entre Ankylosaures !', p: 'Le Nouvel An sur le toit du Train : le décompte de minuit, et deux cadeaux, le Chapeau de minuit et les Feux de minuit.', img: 'hiver/neige.webp', tag: 'Événement' },
+  { d: '2026-12-28', f: '2027-03-06', t: 'La Guerre de Neige', p: 'Six contre six, sur le toit du Train. Le mode est ouvert jusqu’à la Saison 1.', img: 'hiver/neige.webp', tag: 'Mode' },
+  { d: '2027-01-06', f: '2027-01-16', t: 'La Galette des Rois', p: 'Du 6 au 15 janvier. Choisissez votre part : qui a la fève devient le Roi, et il décide qui est éliminé.', img: 'hiver/galette.webp', tag: 'Événement' },
+  { d: '2027-01-09', f: '2027-03-06', t: 'Un tournoi chaque samedi', p: 'À 18 h, dès le 9 janvier. Gratuit, inscription dans le jeu.', img: 'hiver/tournoi.webp', tag: 'Tournoi' },
+  { d: '2027-02-01', f: '2027-02-06', t: 'La Chandeleur', p: 'Du 1er au 5 février. Gardez votre crêpe sur la tête : si elle tombe, vous devenez un fantôme.', img: 'hiver/crepe.webp', tag: 'Événement' },
+  { d: '2027-02-06', f: '2027-02-09', t: 'Le Nouvel An lunaire', p: 'Du 6 au 8 février : trois jours de fête et de lanternes.', img: 'hiver/lunaire.webp', tag: 'Événement' },
+  { d: '2027-02-09', f: '2027-02-14', t: 'Le Bal masqué', p: 'Du 9 au 13 février. Tout le monde a le même masque : reconnaissez vos amis à leur voix.', img: 'hiver/bal.webp', tag: 'Événement' },
+  { d: '2027-02-14', f: '2027-02-22', t: 'La fête des Cœurs', p: 'Du 14 au 21 février. À deux : l’un joue le jour, l’autre la nuit, reliés par un fil de lumière.', img: 'hiver/coeurs.webp', tag: 'Événement' },
   { d: '2027-02-21', f: '2027-02-22', t: 'Le Grand Tournoi de la pré-saison', p: 'Gratuit, à 18 h : 10 000 améthystes et la Coupe IPRHA du Champion au vainqueur.', img: 'captures/tournois.webp', tag: 'Tournoi' },
-  { d: '2027-03-06', f: '2027-03-07', t: 'Saison 1 : le Louvre', p: 'Fin de la pré-saison : les yeux des rangs sont donnés, et le Louvre ouvre, au bout du Vortex.', img: 'interface/louvre.webp', tag: 'Saison' },
+  { d: '2027-03-06', f: '2027-03-07', t: 'Saison 1', p: 'Fin de la pré-saison : les yeux des rangs sont donnés. Une nouvelle carte, un nouvel arbre et les tournois de saison arrivent.', img: 'hiver/vortex.webp', tag: 'Saison' },
 ];
 // (27/12) les nouvelles écrites dans le jeu (le tableau de liège) paraissent aussi ici : même source, rien à recopier
 let ACTUS_JEU = [];
@@ -2346,16 +2403,21 @@ const ROUTE = [
     { d: '2 → 9 déc.', t: 'L’Expert en Faux', p: 'L’ensemble de la semaine dans la boutique.', img: 'vignettes/expert_costume.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-02', b: '2026-12-09' },
     { d: '9 → 16 déc.', t: 'Le Gardien de nuit', p: 'Casquette et lampe torche, pour les rondes de nuit.', img: 'vignettes/gardien_casquette.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-09', b: '2026-12-16' },
     { d: '20 → 25 déc.', t: 'Noël entre Ankylosaures', p: 'Un cadeau chaque jour : pièce après pièce, l’ensemble du Bonhomme de neige.', tag: 'Événement', c: 'var(--g4)', a: '2026-12-20', b: '2026-12-26' },
-    { d: '31 déc. → 1er janv.', t: 'Festoyons entre Ankylosaures !', p: 'Le Nouvel An : un mode de fête, sans Gorgogne, juste pour célébrer ensemble, avec une tenue et un effet du Nouvel An.', tag: 'Événement', c: 'var(--g4)', a: '2026-12-31', b: '2027-01-02' } ] },
+    { d: '31 déc. → 1er janv.', t: 'Festoyons entre Ankylosaures !', p: 'Le décompte de minuit sur le toit du Train, le Chapeau de minuit et les Feux de minuit.', tag: 'Événement', c: 'var(--g4)', a: '2026-12-31', b: '2027-01-02' } ] },
   { m: 'Janvier 2027', ev: [
-    { d: 'Tout le mois', t: 'Le Compétitif continue', p: 'Grimpez les rangs : chaque palier compte pour l’œil du 6 mars.', img: 'icones/am_rubis_p3.webp', tag: 'Compétitif', c: 'var(--g4)', a: '2027-01-01', b: '2027-02-01' },
-    { d: 'Chaque jour', t: 'La boutique du jour', p: 'Six objets du vestiaire, renouvelés chaque nuit à minuit : à suivre en direct plus bas.', img: 'vignettes/cambrioleur_loup.webp', tag: 'Boutique', c: 'var(--g2)', a: '2026-12-02', b: '2027-03-06' } ] },
+    { d: 'Jusqu’au 5 mars', t: 'Guerre de Neige', p: 'Six contre six, sur le toit du Train.', tag: 'Mode', c: 'var(--g3)', a: '2026-12-28', b: '2027-03-06' },
+    { d: '6 → 15 janv.', t: 'La Galette des Rois', p: 'Choisissez votre part de galette. Qui a la fève devient le Roi… et il décide qui est éliminé.', tag: 'Événement', c: 'var(--g4)', a: '2027-01-06', b: '2027-01-16' },
+    { d: 'Dès le 9 janv. · 18 h', t: 'Un tournoi chaque samedi', p: 'Gratuit. L’inscription se fait dans le jeu.', tag: 'Tournoi', c: 'var(--or)', a: '2027-01-09', b: '2027-03-06' },
+    { d: '15 janv.', t: '? ? ?', p: 'Ce jour-là, levez les yeux.', tag: 'Mystère', c: 'var(--g5)', a: '2027-01-15', b: '2027-01-16' } ] },
   { m: 'Février 2027', ev: [
-    { d: '7 → 14 févr.', t: 'La Saint-Valentin', p: 'Un mode qui se joue à deux, une évasion pour les amoureux : les tenues du Gentleman et l’effet cœur à la clé, et l’œil cœur, qu’on ne porte qu’en partie avec celui ou celle avec qui on l’a gagné.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-07', b: '2027-02-15' },
+    { d: '1er → 5 févr.', t: 'La Chandeleur', p: 'Gardez votre crêpe sur la tête toute la partie. Si elle tombe, vous devenez un fantôme.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-01', b: '2027-02-06' },
+    { d: '6 → 8 févr.', t: 'Le Nouvel An lunaire', p: 'Trois jours de fête et de lanternes.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-06', b: '2027-02-09' },
+    { d: '9 → 13 févr.', t: 'Le Bal masqué', p: 'Tout le monde a le même masque. Reconnaissez vos amis à leur voix.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-09', b: '2027-02-14' },
+    { d: '14 → 21 févr.', t: 'La fête des Cœurs', p: 'À deux : l’un joue le jour, l’autre la nuit. Un fil de lumière vous relie.', tag: 'Événement', c: 'var(--g4)', a: '2027-02-14', b: '2027-02-22' },
     { d: '21 févr. · 18 h', t: 'Le Grand Tournoi', p: '10 000 améthystes et la Coupe IPRHA du Champion.', img: 'icones/plaques_coupe_champion.webp', tag: 'Tournoi', c: 'var(--or)', a: '2027-02-21', b: '2027-02-22' } ] },
   { m: 'Mars 2027', ev: [
     { d: '6 mars', t: 'Fin de la pré-saison', p: 'Les yeux des rangs sont donnés aux classés.', img: 'icones/presaison_oeil_amethyste_p5.webp', tag: 'Récompenses', c: 'var(--g5)', a: '2027-03-06', b: '2027-03-07' },
-    { d: '6 mars', t: 'Saison 1 : le Louvre', p: 'La première carte du Vortex, un nouvel arbre, les tournois de saison.', img: 'interface/louvre.webp', tag: 'Saison 1', c: 'var(--marine)', a: '2027-03-06', b: '2027-06-01', photo: 1 } ] },
+    { d: '6 mars', t: 'Saison 1', p: 'Une nouvelle carte, un nouvel arbre, les tournois de saison.', tag: 'Saison 1', c: 'var(--marine)', a: '2027-03-06', b: '2027-06-01' } ] },
 ];
 function rendreSaison() {
   const deb = J('2026-12-02T00:00:00+01:00'), fin = J('2027-03-06T00:00:00+01:00'), n = Date.now();
