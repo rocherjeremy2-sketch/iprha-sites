@@ -119,6 +119,16 @@ nav.principal a[aria-current="page"] { color: var(--marine); background: var(--p
 .b.petit { padding: 8px 11px; font-size: 12.5px; border-radius: 8px; }
 .panier-n { min-width: 18px; height: 18px; border-radius: 9px; background: var(--rouge); color: #fff; font: 700 11px/18px var(--corps); text-align: center; padding: 0 5px; }
 
+/* au téléphone : deux lignes, pas quatre ; les rubriques glissent du doigt */
+@media (max-width: 760px) {
+  header .env { gap: 8px 10px; padding-block: 9px 0; flex-wrap: wrap; }
+  header .marque { flex: 1 1 0; min-width: 0; gap: 9px; } header .marque img { width: 32px; height: 32px; } header .marque b { font-size: 16px; letter-spacing: .1em; white-space: nowrap; } header .marque span { font-size: 9px; letter-spacing: .18em; white-space: nowrap; }
+  header .actions { order: 1; margin-left: 0; } header .actions .b { max-width: 38vw; overflow: hidden; text-overflow: ellipsis; display: block; }
+  nav.principal { order: 2; flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; scroll-snap-type: x proximity; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 34px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 34px), transparent); }
+  nav.principal::-webkit-scrollbar { display: none; } nav.principal a { flex: none; white-space: nowrap; padding: 11px 11px 12px; border-radius: 8px 8px 0 0; scroll-snap-align: start; } nav.principal a:last-child { margin-right: 26px; }
+  .bandeau-haut { display: none; }
+}
+
 main > section { padding-block: 34px 70px; }
 .tete-vue { display: grid; gap: 12px; margin-bottom: 26px; }
 .tete-vue .ligne1 { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
@@ -2467,7 +2477,8 @@ function rendreBJ() {
 async function accueil() {
   let s = null; try { s = await rpc('stats_jeu', { p_jeu: 'ankyl_enquete' }); } catch (e) { s = null; }
   const j1 = Math.max(0, Math.ceil((new Date('2027-03-06T00:00:00+01:00') - new Date()) / 864e5));
-  $('chiffres-cles').replaceChildren(...[['Joueurs inscrits', s ? fmt(s.joueurs) : '0', s ? fmt(s.actifs_7j) + ' actifs cette semaine' : 'les compteurs démarrent le 2 déc.'], ['Parties jouées', s ? fmt(s.parties) : '0', s ? fmt(s.parties_24h) + ' ces dernières 24 h' : 'les compteurs démarrent le 2 déc.'], ['Tournois à venir', s ? fmt(s.tournois_a_venir) : '2', 'dont le Grand Tournoi du 21 févr.'], ['Avant la Saison 1', fmt(j1) + ' j', 'le 6 mars 2027']].map(([l, v, d]) => { const x = el('div'); x.append(el('span', '', l), el('b', '', v), el('small', '', d)); return x; }));
+  const assez = s && s.joueurs >= 225 && s.parties >= 225;      // de petits chiffres ne se montrent pas : ils reviennent tout seuls à 225
+  $('chiffres-cles').replaceChildren(...[assez ? ['Joueurs inscrits', fmt(s.joueurs), fmt(s.actifs_7j) + ' actifs cette semaine'] : ['Entre amis', '2 à 10', 'joueurs, avec un simple code'], assez ? ['Parties jouées', fmt(s.parties), fmt(s.parties_24h) + ' ces dernières 24 h'] : ['Pour jouer', 'Gratuit', 'sans aucune publicité'], ['Tournois à venir', s ? fmt(s.tournois_a_venir) : '2', 'dont le Grand Tournoi du 21 févr.'], ['Avant la Saison 1', fmt(j1) + ' j', 'le 6 mars 2027']].map(([l, v, d]) => { const x = el('div'); x.append(el('span', '', l), el('b', '', v), el('small', '', d)); return x; }));
 }
 
 // Grand Tournoi : la récompense en améthystes est lue en base (table publique « tournois »), le texte du site sert de repli
